@@ -1,0 +1,5 @@
+{
+  "name": "Idea Logger",
+  "description": "A web application where users can log, share, and explore ideas, inspired by Instagram's social feed but focused on text and tags. It allows users to create public ideas, interact with them through likes and comments, and browse a public feed.",
+  "requestFramePermissions": []
+}
